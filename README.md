@@ -26,7 +26,7 @@
 
 ### // sobre mi
 
-Soy Yerick, aunque aqu me puse `ice_cube`. Soy de Cd. del Carmen, Campeche. Estudio Tecnologías de la Información Digital, con enfoque en programación, y ando por el séptimo cuatrimestre.
+Soy Yerick, aunque aqui me puse `ice_cube`. Soy de Cd. del Carmen, Campeche. Estudio Tecnologías de la Información Digital, con enfoque en programación, y ando por el séptimo cuatrimestre.
 
 Todavía no tengo experiencia en un trabajo formal, así que todo lo que sé lo he sacado de la escuela, de proyectos propios y de equivocarme bastante. Prefiero eso a fingir que ya lo sé todo.
 
