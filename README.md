@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/perfil.jpg" alt="ice_cube" width="220">
+<img src="assets/perfil.jpg" alt="ice_cube" width="100%">
 
 # ice_cube
 
