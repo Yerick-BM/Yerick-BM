@@ -17,8 +17,8 @@
 <br><br>
 
 <img src="https://img.shields.io/badge/Cd._del_Carmen%2C_Campeche-0d1117?style=flat-square&logo=googlemaps&logoColor=white" alt="Cd. del Carmen">
-<img src="https://img.shields.io/github/followers/cayebamo-maker?label=seguidores&style=flat-square&logo=github&color=0d1117" alt="">
-<img src="https://komarev.com/ghpvc/?username=cayebamo-maker&label=visitas&style=flat-square&color=0d1117" alt="">
+<img src="https://img.shields.io/github/followers/Yerick-BM?label=seguidores&style=flat-square&logo=github&color=0d1117" alt="">
+<img src="https://komarev.com/ghpvc/?username=Yerick-BM&label=visitas&style=flat-square&color=0d1117" alt="">
 
 </div>
 
@@ -64,12 +64,12 @@ Me gusta el código que se entiende a la primera: nombres claros, pocas vueltas 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=cayebamo-maker&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d" alt="" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cayebamo-maker&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d" alt="" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yerick-BM&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d" alt="" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yerick-BM&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d" alt="" />
 
-<img src="https://streak-stats.demolab.com?user=cayebamo-maker&theme=dark&background=0D1117&border_color=30363D" alt="" />
+<img src="https://streak-stats.demolab.com?user=Yerick-BM&theme=dark&background=0D1117&border_color=30363D" alt="" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cayebamo-maker&theme=github-compact&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&hide_border=true" alt="" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yerick-BM&theme=github-compact&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&hide_border=true" alt="" />
 
 </div>
 
