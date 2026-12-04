@@ -26,11 +26,11 @@
 
 ### // sobre mi
 
-Soy Yerick, aunque en internet casi siempre soy `ice_cube`. Soy de Cd. del Carmen, Campeche. Estudio Tecnologías de la Información Digital, con enfoque en programación, y ando por el séptimo cuatrimestre.
+Soy Yerick, aunque aqu me puse `ice_cube`. Soy de Cd. del Carmen, Campeche. Estudio Tecnologías de la Información Digital, con enfoque en programación, y ando por el séptimo cuatrimestre.
 
 Todavía no tengo experiencia en un trabajo formal, así que todo lo que sé lo he sacado de la escuela, de proyectos propios y de equivocarme bastante. Prefiero eso a fingir que ya lo sé todo.
 
-Me gusta el código que se entiende a la primera: nombres claros, pocas vueltas y nada que obligue a adivinar qué hace cada cosa.
+Me gusta el código y estoy abierto a consejos y nuevas experiencias.
 
 <br>
 
@@ -40,7 +40,7 @@ Me gusta el código que se entiende a la primera: nombres claros, pocas vueltas 
 › Probando un poco de todo: frontend, backend, fullstack y móvil, todavía sin casarme con nada
 › Metido en seguridad informática y en bases de datos en la nube
 › Leyendo sobre fundamentos de inteligencia artificial
-› Investigando cómo se distingue a un humano de un bot en la web, y cómo automatizar sin hacer trampa
+
 
 <br>
 
