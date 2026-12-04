@@ -77,6 +77,7 @@ Me gusta el código y estoy abierto a consejos y nuevas experiencias.
 
 ### // cosas random
 
+› La verdad no domino todas esas tecnologías pero se veía muy vacio  
 › Mi foto de perfil es un gato dormilón. No hay más historia de la que parece
 › Soy de los que abren veinte pestañas para resolver un error de una línea
 › El deporte me ayuda a desconectarme cuando el código no sale
